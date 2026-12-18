@@ -1,0 +1,70 @@
+{
+ "trip": "Client visit (fictional)",
+ "days": 4,
+ "per_diem": 180,
+ "budget": 2000,
+ "schedule": [
+  {
+   "day": 1,
+   "time": "09:00",
+   "title": "Client kickoff",
+   "kind": "meeting"
+  },
+  {
+   "day": 1,
+   "time": "09:00",
+   "title": "Vendor call",
+   "kind": "call"
+  },
+  {
+   "day": 1,
+   "time": "14:00",
+   "title": "Site tour",
+   "kind": "visit"
+  },
+  {
+   "day": 2,
+   "time": "10:00",
+   "title": "Workshop",
+   "kind": "meeting"
+  },
+  {
+   "day": 3,
+   "time": "11:00",
+   "title": "Negotiation",
+   "kind": "meeting"
+  },
+  {
+   "day": 4,
+   "time": "16:00",
+   "title": "Flight home",
+   "kind": "travel"
+  }
+ ],
+ "receipts": [
+  {
+   "label": "Hotel",
+   "amount": 620,
+   "category": "hotel",
+   "has_receipt": true
+  },
+  {
+   "label": "Meals",
+   "amount": 210,
+   "category": "meals",
+   "has_receipt": true
+  },
+  {
+   "label": "Transport",
+   "amount": 145,
+   "category": "transport",
+   "has_receipt": true
+  },
+  {
+   "label": "Incidentals",
+   "amount": 38,
+   "category": "other",
+   "has_receipt": false
+  }
+ ]
+}
